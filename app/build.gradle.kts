@@ -119,7 +119,7 @@ dependencies {
     // Draws the pairing QR code (Apache 2.0).
     implementation("com.google.zxing:core:3.6.0")
 
-    // Shizuku (Apache 2.0): the utilities on this very phone, as its shell user.
+    // Shizuku (MIT): the utilities on this very phone, as its shell user.
     implementation("dev.rikka.shizuku:api:13.1.5")
     implementation("dev.rikka.shizuku:provider:13.1.5")
 
