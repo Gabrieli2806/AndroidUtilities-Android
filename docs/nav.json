@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "title": { "en": "Start here", "es": "Para empezar" },
+      "pages": [
+        { "id": "connect", "en": "connect.md", "es": "conectar.md", "icon": "rocket" }
+      ]
+    },
+    {
+      "title": { "en": "Using it", "es": "Usarla" },
+      "pages": [
+        { "id": "control", "en": "control.md", "es": "controlar.md", "icon": "keyboard" },
+        { "id": "apps-and-files", "en": "apps-and-files.md", "es": "apps-y-archivos.md", "icon": "package" },
+        { "id": "utilities", "en": "utilities.md", "es": "utilidades.md", "icon": "gauge" }
+      ]
+    },
+    {
+      "title": { "en": "For developers", "es": "Para desarrolladores" },
+      "pages": [
+        { "id": "ai-agents", "en": "ai-agents.md", "es": "agentes-de-ia.md", "icon": "server" },
+        { "id": "build", "en": "build.md", "es": "compilar.md", "icon": "code" }
+      ]
+    }
+  ]
+}
